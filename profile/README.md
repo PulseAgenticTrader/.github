@@ -1,34 +1,34 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Pulse. Evidence first. Hard limits. Only code trades." src="assets/banner-light.svg" width="100%">
+    <img alt="Pulse. Seven months live. Now restarting it with a partner." src="assets/banner-light.svg" width="100%">
   </picture>
 </p>
 
-<h3 align="center">Automated trading on Solana, built evidence first.</h3>
+<h3 align="center">A trading bot on Solana, restarting in Rust.</h3>
 
 <p align="center">
-  Pulse records on-chain activity, studies what it records, and trades only the strategies that passed their gates, inside hard limits.
+  Pulse began as live trading systems on Solana, run for seven months and moved from TypeScript to Rust along the way. Now two engineers are restarting it as a full trading bot, in Rust again, with Python for the research.
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 <p align="center">
   <img src="assets/icon-evidence.svg" alt="" width="48"><br>
-  <b>Evidence first</b><br>
-  Every idea is written down before it's tested. A strategy trades only after it passes its gates.
-</p>
-
-<p align="center">
-  <img src="assets/icon-limits.svg" alt="" width="48"><br>
-  <b>Hard limits</b><br>
-  Every limit lives in versioned settings, never in code. Three guards stand before the chain, and each refuses rather than guesses.
+  <b>Written down first</b><br>
+  Every idea is written down before it's tested.
 </p>
 
 <p align="center">
   <img src="assets/icon-code.svg" alt="" width="48"><br>
-  <b>Only code trades</b><br>
-  Agents research and build. They never hold keys or place orders.
+  <b>Approved both ways</b><br>
+  No change is merged without the other side's approval and passing checks.
+</p>
+
+<p align="center">
+  <img src="assets/icon-limits.svg" alt="" width="48"><br>
+  <b>Not trading yet</b><br>
+  Right now we're studying and testing strategies. It doesn't trade yet.
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
