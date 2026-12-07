@@ -204,7 +204,7 @@ PAGE = """<!doctype html>
 </div>
 <header class="org">
   <img src="../brand/logo/avatar.svg" alt="">
-  <div><h1>PulseAgenticTrader</h1><p>Evidence first. Hard limits. Only code trades.</p></div>
+  <div><h1>PulseAgenticTrader</h1><p>Seven months live. Now restarting it with a partner.</p></div>
 </header>
 <nav class="tabs"><span>Overview</span><span>Repositories</span><span>Projects</span><span>Packages</span><span>People</span></nav>
 <main class="wrap">
